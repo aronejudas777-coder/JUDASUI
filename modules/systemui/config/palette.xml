@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="qs_center_primary_bg_color">#00000000</color>
+    <color name="qs_focus_color">#FF06B6D4</color>
+    <color name="ts_icon_bg_color_active">#FF06B6D4</color>
+    <color name="ts_icon_bg_color_active_light">#FF22D3EE</color>
+    <color name="ts_icon_bg_color_disable">#333D3D3D</color>
+    <color name="ts_icon_bg_color_inactive">#553D3D3D</color>
+    <color name="ts_brightness_mirro_bg_blur_color">#3306B6D4</color>
+    <color name="ts_qs_background_color">#00000000</color>
+</resources>
