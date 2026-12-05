@@ -1,0 +1,4 @@
+PROJECT=$HOME/JUDASUI
+SOURCE=/sdcard/JudasSystemUIWork/TranSystemUI-decoded
+WORK=/sdcard/JudasSystemUIWork/TranSystemUI-JUDASUI
+OUTPUT=$HOME/JUDASUI/build/JUDASUI-SystemUI-test.apk
